@@ -5,8 +5,7 @@
 of the Tedee Bridge** (Bridge API v1.0), without the Tedee cloud: lock state
 (locked, unlocked, half-locked, moving, jammed), door sensor, battery and
 charging, connection. Locking is always allowed; unlocking and opening the
-door (pull spring) are off until the user allows them. Unofficial, not
-affiliated with Tedee.
+door (pull spring) are off until the user allows them. Unofficial.
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 
@@ -88,5 +87,5 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 ## License
 
 Apache-2.0 (see [LICENSE](LICENSE)); the ported aiotedee logic is MIT (see
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)). Tedee is a trademark of its
-owner; this project is not affiliated with Tedee.
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
+Tedee and its logo are trademarks of Tedee Spółka z ograniczoną odpowiedzialnością. This integration is unofficial, is not affiliated with Tedee and is not endorsed or sponsored by Tedee Spółka z ograniczoną odpowiedzialnością.

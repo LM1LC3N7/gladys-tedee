@@ -1,6 +1,6 @@
 # Tedee
 
-Intégration non officielle, sans lien avec Tedee. Elle amène dans Gladys les
+Intégration non officielle. Tedee et son logo sont des marques de Tedee Spółka z ograniczoną odpowiedzialnością. Cette intégration est non officielle, sans lien avec Tedee ni approuvée par Tedee Spółka z ograniczoną odpowiedzialnością. Elle amène dans Gladys les
 serrures connectées **Tedee GO** et **Tedee PRO** appairées à un **Tedee
 Bridge**, par l'API locale officielle du bridge (Bridge API v1.0) : tout reste
 sur votre réseau local, sans le cloud Tedee.

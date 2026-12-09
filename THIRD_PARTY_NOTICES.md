@@ -41,5 +41,5 @@ SOFTWARE.
 
 The official documentation of the Tedee Bridge local API
 (https://docs.tedee.com/bridge-api) describes the protocol this integration
-speaks. Tedee is a trademark of its owner; this integration is unofficial and
-not affiliated with Tedee.
+speaks.
+Tedee and its logo are trademarks of Tedee Spółka z ograniczoną odpowiedzialnością. This integration is unofficial, is not affiliated with Tedee and is not endorsed or sponsored by Tedee Spółka z ograniczoną odpowiedzialnością.

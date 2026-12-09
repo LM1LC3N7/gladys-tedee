@@ -153,3 +153,4 @@ up to date at the end of every milestone.
   first patch release gives 0.1.1.
 - **Docker**: not installed on the development PC, so no end-to-end test in a
   container yet; the CI builds the image.
+- Official logo (rule of Louis 2026-12-05): permitted. Logo = inline SVG of the header of https://tedee.com (unmodified colors); /legal/ and /terms-conditions/ have no logo rule. Owner read in the terms: Tedee Spółka z ograniczoną odpowiedzialnością (Warsaw).

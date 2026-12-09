@@ -1,6 +1,6 @@
 # Tedee
 
-Unofficial integration, not affiliated with Tedee. It brings the **Tedee GO**
+Unofficial integration. Tedee and its logo are trademarks of Tedee Spółka z ograniczoną odpowiedzialnością. This integration is unofficial, is not affiliated with Tedee and is not endorsed or sponsored by Tedee Spółka z ograniczoną odpowiedzialnością. It brings the **Tedee GO**
 and **Tedee PRO** smart locks paired with a **Tedee Bridge** into Gladys,
 through the official local API of the bridge (Bridge API v1.0): everything
 stays on your local network, without the Tedee cloud.
